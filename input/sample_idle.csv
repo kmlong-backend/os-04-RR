@@ -1,0 +1,4 @@
+ca biên: CPU rảnh từ 3 đến 7 + kiểm tra không tự tính CS khi chỉ có 1 tiến trình trong hàng đợi
+process_id,arrival_time,burst_time
+P1,0,3
+P2,7,4
